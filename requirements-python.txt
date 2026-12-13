@@ -1,0 +1,8 @@
+requests>=2.31,<3
+comtypes>=1.4.17
+numpy>=2.4
+av>=18.1
+sounddevice>=0.5.6
+pystray>=0.19.5
+faster-whisper>=1.2.1
+truststore>=0.10

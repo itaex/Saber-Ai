@@ -1,0 +1,35 @@
+# Personal data: settings, API key, memories, chat history, logs
+/data/*
+# ...except the Saber voice sample that ships with the repo
+!/data/voices/
+/data/voices/Screen Recording*
+/data/voices/screen-recording*
+
+# Installed libraries (Install.cmd recreates them)
+/python_vendor/
+/Tools/python_vendor/
+__pycache__/
+
+# AI models and runtimes (downloaded on first start or added by the user)
+/model/
+/LLama/
+/LLama-cuda/
+/Tools/image/
+/Tools/voice-clone/
+
+# Logs and local tool state
+*.log
+/Tools/last-error.txt
+/Tools/tools-settings.json
+
+# Build output
+/target/
+/dist/
+/Saber-source.zip
+/Saber-Python.zip
+*.exe
+
+# Private notes (stay on this PC)
+/RESTORE.md
+/AI_HANDOFF.md
+/REDESIGN_BLUEPRINT.md

@@ -1,0 +1,22 @@
+{
+ "size": [
+  157,
+  246
+ ],
+ "ground": 234,
+ "fps": 12,
+ "animations": {
+  "idle": 36,
+  "walk": 36,
+  "wave": 42,
+  "hop": 34,
+  "thinking": 57,
+  "typing": 25,
+  "reading": 31,
+  "celebrate": 21,
+  "surprised": 52,
+  "confused": 53,
+  "sleep": 51,
+  "wake": 59
+ }
+}
